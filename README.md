@@ -1,3 +1,5 @@
+English | [Русский](README.ru.md)
+
 <h1 align="center">Flask XRates</h1>
 
 <p align="center">
@@ -22,6 +24,7 @@
   </sub>
 </p>
 
+
 ## Features
 
 - 🌐 HTML dashboard for viewing and managing exchange rates
@@ -33,7 +36,6 @@
 - 🧪 Unit and integration tests
 - 🏗️ Flask Application Factory architecture
 
----
 
 ## Tech Stack
 
@@ -50,7 +52,6 @@
 | Testing | unittest |
 | Logging | logging |
 
----
 
 ## Architecture
 
@@ -68,13 +69,11 @@
                     │
           ┌─────────┴─────────┐
           ▼                   ▼
-      SQLite DB         Logging
+      SQLite DB            Logging
           │
           ▼
-    HTML • JSON • XML
+   HTML • JSON • XML
 ```
-
----
 
 ## Screenshots
 
@@ -91,7 +90,6 @@
   </tr>
 </table>
 
----
 
 ## API Endpoints
 
@@ -104,8 +102,6 @@
 | `/update/<from>/<to>`  | Update a single pair                 |
 | `/edit/<from>/<to>`    | Edit a single pair *(IP restricted)* |
 | `/logs`                | Application logs *(IP restricted)*   |
-
----
 
 
 ## Getting Started
@@ -137,7 +133,7 @@ Windows
 
 ```bash
 python -m pip install --upgrade pip
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 ### Run application
@@ -149,6 +145,8 @@ Open http://127.0.0.1:5000 in your browser.
 
 ### Start scheduler
 
+Open a separate terminal, navigate to the project directory, activate the virtual environment, and run:
+
 ```bash
 python -m app.tasks
 ```
@@ -159,23 +157,15 @@ python -m app.tasks
 python -m unittest tests.tests -v
 ```
 
----
 
-## Project Goals
+## Future Improvements
 
-This project was originally created while learning Flask and later modernized with a cleaner architecture, improved documentation, testing, and maintainable project structure.
+- Containerization with Docker
+- Historical exchange rate storage
+- Exchange rate trend visualization
+- Support for additional currency exchange rate providers
+- Configurable automatic update intervals
 
-The project showcases practical experience with:
-
-- Flask application factory pattern
-- External API integration
-- Background task scheduling
-- SQLite and Peewee ORM
-- JSON/XML endpoints
-- Structured logging
-- Unit and integration testing
-
----
 
 ## License
 
